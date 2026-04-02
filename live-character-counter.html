@@ -1,0 +1,20 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>live-character-changer</live-character-changer></title>
+</head>
+<body>
+    <textarea id="nameInput" placeholder="Type something..."></textarea>
+  <p id="display"></p>
+</body>
+<script>
+  const input = document.getElementById("nameInput");
+  const display = document.getElementById("display");
+
+  input.addEventListener("input", function (event) {
+    display.textContent = "Characters: " + event.target.value;
+  });
+
+</script>
+</html>
