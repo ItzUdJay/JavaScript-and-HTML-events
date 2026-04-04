@@ -1,0 +1,23 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyboard Tracker</title>
+</head>
+<body>
+    <p id="Name">Shift</p>
+
+</body>
+<script>
+    const name = document.getElementById("name");
+    document.addEventListener("keydown", function (event){ 
+        console.log("key pressed:", event.key);
+
+        if(event.key === "Shift") {
+            console.log("Shift key was pressed!")
+        }
+
+       
+    });
+</script>
+</html>
