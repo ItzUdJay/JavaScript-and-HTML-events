@@ -5,19 +5,16 @@
     <title>Keyboard Tracker</title>
 </head>
 <body>
-    <p id="Name">Shift</p>
+      <p id="Name" >I am Udochukwu........</p>
+   
+
+   
 
 </body>
 <script>
-    const name = document.getElementById("name");
+    const Name = document.getElementById("Name");
     document.addEventListener("keydown", function (event){ 
-        console.log("key pressed:", event.key);
-
-        if(event.key === "Shift") {
-            console.log("Shift key was pressed!")
-        }
-
-       
+        Name.textContent = "Last key pressed:" + event.key;
     });
 </script>
 </html>
